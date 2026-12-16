@@ -1,0 +1,10 @@
+buildscript {
+    repositories { google(); mavenCentral() }
+    // AGP 自带 Kotlin 支持，这里只把 Kotlin 的版本定到与 Compose 编译器插件一致
+    dependencies { classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21' }
+}
+
+plugins {
+    id 'com.android.application' version '9.5.1' apply false
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.4.21' apply false
+}

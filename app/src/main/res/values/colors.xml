@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 界面的配色在 Theme.kt；这里只有窗口启动时的底色和应用图标的渐变底 -->
+    <color name="window_background">#EDEEF4</color>
+    <color name="hero_bg">#26336F</color>
+    <color name="hero_bg_end">#141B33</color>
+</resources>

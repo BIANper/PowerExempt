@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+    namespace 'local.powerexempt'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'local.powerexempt'
+        minSdk 31
+        targetSdk 35
+        versionCode 3
+        versionName '1.2'
+    }
+
+    buildTypes {
+        release {
+            // 仅供本地测试。分发前应改用由发布者管理的签名。
+            signingConfig signingConfigs.debug
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        aidl true
+        buildConfig true
+        compose true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        // 只有中文界面，文字直接写在代码里，不做多语言与从右到左排版
+        disable 'HardcodedText', 'SetTextI18n', 'RtlEnabled', 'RtlSymmetry'
+    }
+}
+
+dependencies {
+    def shizuku = '13.1.5'
+    implementation "dev.rikka.shizuku:api:$shizuku"
+    implementation "dev.rikka.shizuku:provider:$shizuku"
+    implementation platform('androidx.compose:compose-bom:2026.09.00')
+    // Material 3 Expressive 的组件在 1.5 这一版里，BOM 目前还指向 1.4
+    implementation 'androidx.compose.material3:material3:1.5.0-rc01'
+    implementation 'androidx.compose.material3.adaptive:adaptive-layout'
+    implementation 'androidx.compose.material3.adaptive:adaptive-navigation'
+    implementation 'androidx.activity:activity-compose:1.13.0'
+}

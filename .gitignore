@@ -1,0 +1,42 @@
+# Gradle, Android Studio and local SDK settings
+.gradle/
+.kotlin/
+.idea/
+*.iml
+build/
+.cxx/
+.externalNativeBuild/
+local.properties
+.DS_Store
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+keystore.properties
+signing.properties
+key.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+google-services.json
+
+# Generated packages, profiling data and device captures
+*.apk
+*.aab
+*.apks
+*.hprof
+*.trace
+*.log
+*.logcat
+*.perfetto-trace
+/captures/
+/diagnostics/
+/dumps/
+bugreport-*.zip
+logcat*.txt
+dumpsys*.txt
+batterystats*.txt

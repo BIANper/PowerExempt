@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用图标的底：深色面由左上到右下略微变化，同首页的概览卡片 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/hero_bg_end"
+        android:startColor="@color/hero_bg" />
+</shape>

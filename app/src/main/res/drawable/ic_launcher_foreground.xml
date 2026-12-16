@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 三条双色横条：蓝是前台、橙是后台，同列表里的耗电条；画布 108，图形在中间 66 的安全区内 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#5B8CFF" android:pathData="M31,33H46a2,2 0,0 1,2,2V41a2,2 0,0 1,-2,2H31a5,5 0,0 1,0,-10z" />
+    <path android:fillColor="#FF9A3D" android:pathData="M52,33H77a5,5 0,0 1,0,10H52a2,2 0,0 1,-2,-2V35a2,2 0,0 1,2,-2z" />
+    <path android:fillColor="#5B8CFF" android:pathData="M31,49H52a2,2 0,0 1,2,2V57a2,2 0,0 1,-2,2H31a5,5 0,0 1,0,-10z" />
+    <path android:fillColor="#FF9A3D" android:pathData="M58,49H63a5,5 0,0 1,0,10H58a2,2 0,0 1,-2,-2V51a2,2 0,0 1,2,-2z" />
+    <path android:fillColor="#5B8CFF" android:pathData="M31,65H34a2,2 0,0 1,2,2V73a2,2 0,0 1,-2,2H31a5,5 0,0 1,0,-10z" />
+    <path android:fillColor="#FF9A3D" android:pathData="M40,65H49a5,5 0,0 1,0,10H40a2,2 0,0 1,-2,-2V67a2,2 0,0 1,2,-2z" />
+</vector>
